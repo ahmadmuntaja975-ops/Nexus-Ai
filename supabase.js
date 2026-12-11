@@ -10,3 +10,4 @@ if (!window.supabase?.createClient) {
 } else {
   console.warn("Add your Supabase URL and publishable key in supabase.js.");
 }
+    
