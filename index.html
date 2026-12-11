@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0a12">
+  <title>NEXUS AI — Personal Knowledge Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-pending">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Nexus AI home">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span>NEXUS<span class="brand-ai">AI</span></span>
+      </a>
+
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-page="overview"><span class="nav-icon">⌂</span><span>Overview</span></button>
+        <button class="nav-link" data-page="chat"><span class="nav-icon">✳</span><span>AI Assistant</span><span class="nav-badge">NEW</span></button>
+        <button class="nav-link" data-page="documents"><span class="nav-icon">▤</span><span>My Documents</span></button>
+        <button class="nav-link" data-page="study"><span class="nav-icon">▧</span><span>Study Studio</span></button>
+        <button class="nav-link" data-page="notes"><span class="nav-icon">▱</span><span>My Notes</span></button>
+      </nav>
+
+      <div class="sidebar-divider"></div>
+      <div class="workspace-label">YOUR SPACE</div>
+      <div class="storage-card">
+        <div class="storage-top"><span class="storage-icon">▣</span><span>Storage</span><span class="storage-value">0 MB</span></div>
+        <div class="storage-track"><span></span></div>
+        <p>Your knowledge, all in one place.</p>
+      </div>
+
+      <div class="sidebar-bottom">
+        <button class="nav-link" data-page="settings"><span class="nav-icon">⚙</span><span>Settings</span></button>
+        <div class="profile">
+          <div class="avatar" id="profileAvatar">NX</div>
+          <div class="profile-copy"><strong id="profileName">NEXUS User</strong><span id="profileEmail">Signed in</span></div>
+          <button class="more-button" id="logoutBtn" type="button" aria-label="Sign out">↪</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-button mobile-menu" id="menuToggle" aria-label="Open navigation">☰</button>
+          <div class="breadcrumb">Workspace <span>/</span> <strong id="breadcrumbPage">Overview</strong></div>
+        </div>
+        <div class="topbar-actions">
+          <label class="search-box"><span>⌕</span><input id="globalSearch" type="search" placeholder="Search anything..." aria-label="Search dashboard"><kbd>⌘ K</kbd></label>
+          <button class="icon-button theme-toggle" id="themeToggle" aria-label="Toggle theme">☼</button>
+          <button class="notification-button" aria-label="Notifications">♧<i></i></button>
+          <div class="top-avatar" id="topAvatar">NX</div>
+        </div>
+      </header>
+
+      <div class="page-content">
+        <section class="page-view active" id="page-overview">
+          <div class="welcome-row">
+            <div><div class="eyebrow"><span class="live-dot"></span> YOUR PERSONAL KNOWLEDGE SPACE</div><h1>Welcome back, <span id="welcomeName">there</span> <span class="wave">✦</span></h1><p class="subheading">Turn what you know into what you can do.</p></div>
+            <button class="primary-button" data-go="chat"><span>✳</span> Ask Nexus AI</button>
+          </div>
+
+          <section class="hero-card">
+            <div class="hero-glow"></div>
+            <div class="hero-content">
+              <div class="hero-kicker"><span class="sparkle">✧</span> YOUR SECOND BRAIN, POWERED BY AI</div>
+              <h2>Big ideas start with<br><span>better questions.</span></h2>
+              <p>Bring your knowledge together. Explore your documents, discover insights, and make learning feel effortless.</p>
+              <button class="hero-button" data-go="chat">Start a conversation <span>↗</span></button>
+            </div>
+            <div class="orbit-art" aria-hidden="true">
+              <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+              <div class="core"><span>✳</span></div><i class="orbit-dot dot-one"></i><i class="orbit-dot dot-two"></i><i class="orbit-dot dot-three"></i>
+            </div>
+            <div class="hero-index">N / 01</div>
+          </section>
+
+          <div class="section-heading"><div><h3>Your workspace</h3><p>A quick look at your knowledge hub.</p></div><button class="text-button" data-go="documents">View all <span>→</span></button></div>
+          <div class="stats-grid">
+            <article class="stat-card"><div class="stat-top"><span class="stat-icon purple">▤</span><span class="stat-trend">Workspace</span></div><div class="stat-number">0</div><div class="stat-label">Documents added</div><div class="stat-foot"><span class="mini-bar"><i style="height:45%"></i><i style="height:65%"></i><i style="height:40%"></i><i style="height:80%"></i><i style="height:58%"></i><i style="height:100%"></i></span><span>Keep building</span></div></article>
+            <article class="stat-card"><div class="stat-top"><span class="stat-icon blue">✳</span><span class="stat-trend">This week</span></div><div class="stat-number">0</div><div class="stat-label">AI conversations</div><div class="stat-foot"><span class="stat-positive">—</span><span>vs. last week</span></div></article>
+            <article class="stat-card"><div class="stat-top"><span class="stat-icon orange">▧</span><span class="stat-trend">Learning</span></div><div class="stat-number">0</div><div class="stat-label">Study sessions</div><div class="stat-foot"><span class="stat-positive">—</span><span>Nice progress</span></div></article>
+            <article class="stat-card"><div class="stat-top"><span class="stat-icon green">▱</span><span class="stat-trend">Personal library</span></div><div class="stat-number">0</div><div class="stat-label">Notes created</div><div class="stat-foot"><span class="stat-positive">—</span><span>recently added</span></div></article>
+          </div>
+
+          <div class="content-grid">
+            <section class="panel recent-panel">
+              <div class="panel-heading"><div><h3>Recently opened</h3><p>Pick up where you left off.</p></div><button class="icon-button small" aria-label="More options">•••</button></div>
+              <div class="recent-list"></div>
+            </section>
+            <section class="panel quick-panel">
+              <div class="panel-heading"><div><h3>Quick actions</h3><p>What would you like to do?</p></div></div>
+              <div class="quick-grid">
+                <button class="quick-action" data-go="chat"><span class="quick-icon violet">✳</span><strong>Ask AI</strong><small>Get instant answers</small><span class="quick-arrow">↗</span></button>
+                <button class="quick-action" data-go="documents"><span class="quick-icon cyan">＋</span><strong>Upload file</strong><small>Add to your library</small><span class="quick-arrow">↗</span></button>
+                <button class="quick-action" data-go="study"><span class="quick-icon amber">▧</span><strong>Create a quiz</strong><small>Test your knowledge</small><span class="quick-arrow">↗</span></button>
+                <button class="quick-action" data-go="notes"><span class="quick-icon rose">✎</span><strong>Write a note</strong><small>Capture an idea</small><span class="quick-arrow">↗</span></button>
+              </div>
+            </section>
+          </div>
+          <div class="bottom-tip"><span class="tip-icon">✧</span><div><strong>A little tip from Nexus</strong><p>Upload your study material to create summaries, flashcards, and quizzes from one place.</p></div><button data-go="documents">Explore documents →</button></div>
+        </section>
+
+        <section class="page-view" id="page-chat">
+          <div class="page-title-row"><div><div class="eyebrow">YOUR AI COMPANION</div><h1>AI Assistant</h1><p class="subheading">Think out loud. Get clarity. Keep moving.</p></div><button class="secondary-button" id="newChat">＋ New chat</button></div>
+          <div class="chat-layout">
+            <aside class="chat-history panel"><div class="history-title">RECENT CHATS <button class="icon-button small" aria-label="Chat options">＋</button></div><div class="history-note">Your conversations will appear here.</div></aside>
+            <div class="chat-main panel">
+              <div class="chat-welcome"><div class="assistant-orb">✳</div><h2>What’s on your mind?</h2><p>Ask a question or choose a prompt to get started.</p></div>
+              <div class="suggestion-row"><button class="suggestion" data-prompt="Explain a complex topic in simple terms">✧ Explain a complex topic</button><button class="suggestion" data-prompt="Help me create a study plan">▧ Create a study plan</button><button class="suggestion" data-prompt="Give me ideas for a web development project">⌘ Brainstorm ideas</button></div>
+              <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+              <form class="chat-composer" id="chatForm"><textarea id="chatInput" rows="1" placeholder="Message Nexus AI..." aria-label="Message Nexus AI"></textarea><div class="composer-bottom"><span>✧ AI requires a deployed backend</span><button type="submit" aria-label="Send message">↑</button></div></form>
+              <div class="chat-disclaimer">Nexus AI can make mistakes. Verify important information.</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="page-view" id="page-documents">
+          <div class="page-title-row"><div><div class="eyebrow">YOUR KNOWLEDGE LIBRARY</div><h1>My Documents</h1><p class="subheading">All your important information, in one place.</p></div><button class="primary-button" id="uploadTrigger">＋ Upload document</button></div>
+          <div class="document-toolbar"><div class="filter-tabs"><button class="filter-tab active">All files <span>0</span></button><button class="filter-tab">PDFs</button><button class="filter-tab">Recently added</button></div><div class="document-search">⌕ <input id="documentSearch" placeholder="Find a document..."></div></div>
+          <div class="upload-drop panel" id="dropZone"><div class="upload-symbol">↑</div><strong>Drop your files here</strong><p>or <button id="browseFiles">browse files</button> to upload</p><small>PDF, DOCX, TXT · Max 10 MB · Private cloud storage</small><input type="file" id="fileInput" accept=".pdf,.doc,.docx,.txt" hidden></div>
+          <div class="section-heading document-heading"><div><h3>All documents <span class="muted-count" id="documentCount">0</span></h3><p>Your recently added knowledge.</p></div><button class="icon-button small" aria-label="Change view">▦</button></div>
+          <div class="document-grid" id="documentGrid"></div>
+        </section>
+
+        <section class="page-view" id="page-study">
+          <div class="page-title-row"><div><div class="eyebrow">LEARN A LITTLE BETTER</div><h1>Study Studio</h1><p class="subheading">Turn information into knowledge that sticks.</p></div></div>
+          <div class="study-hero panel"><div><span class="eyebrow">YOUR LEARNING TOOLKIT</span><h2>Make learning<br><span>work for you.</span></h2><p>Build active recall into your routine with focused study tools.</p></div><div class="study-art">✧<span>▧</span><i></i></div></div>
+          <div class="section-heading"><div><h3>Choose your study tool</h3><p>Pick a format and start learning.</p></div></div>
+          <div class="study-grid">
+            <article class="study-card"><div class="study-card-icon violet">▧</div><span class="card-tag">ACTIVE RECALL</span><h3>Quiz Maker</h3><p>Test your understanding with quick practice questions.</p><button class="secondary-button study-action" data-tool="Quiz Maker">Create a quiz <span>→</span></button></article>
+            <article class="study-card"><div class="study-card-icon blue">▤</div><span class="card-tag">SPACED REPETITION</span><h3>Flashcards</h3><p>Review key concepts with simple question-and-answer cards.</p><button class="secondary-button study-action" data-tool="Flashcards">Make flashcards <span>→</span></button></article>
+            <article class="study-card"><div class="study-card-icon orange">✧</div><span class="card-tag">QUICK UNDERSTANDING</span><h3>Smart Summary</h3><p>Break long topics into clear, digestible takeaways.</p><button class="secondary-button study-action" data-tool="Smart Summary">Create summary <span>→</span></button></article>
+          </div>
+          <div class="demo-notice">✧ Study tools use the AI backend when configured.</div>
+        </section>
+
+        <section class="page-view" id="page-notes">
+          <div class="page-title-row"><div><div class="eyebrow">THOUGHTS WORTH KEEPING</div><h1>My Notes</h1><p class="subheading">Capture ideas before they disappear.</p></div><button class="primary-button" id="addNote">＋ New note</button></div>
+          <div class="notes-toolbar"><div class="document-search">⌕ <input id="noteSearch" placeholder="Search your notes..."></div><span class="notes-count" id="notesCount">0 notes</span></div>
+          <div class="notes-grid" id="notesGrid"></div>
+        </section>
+
+        <section class="page-view" id="page-settings">
+          <div class="page-title-row"><div><div class="eyebrow">MAKE NEXUS YOURS</div><h1>Settings</h1><p class="subheading">Manage your workspace preferences.</p></div></div>
+          <div class="settings-panel panel"><div class="settings-section"><div><h3>Appearance</h3><p>Choose how your workspace looks.</p></div><button class="secondary-button" id="settingsTheme">Toggle light / dark</button></div><div class="settings-section"><div><h3>Workspace profile</h3><p>Personalize your workspace identity.</p></div><div class="settings-profile"><div class="avatar">AM</div><div><strong id="settingsName">NEXUS User</strong><small id="settingsEmail">Signed in</small></div></div></div><div class="settings-section"><div><h3>About this project</h3><p>NEXUS AI · Knowledge workspace</p></div><span class="version-pill">Version 1.0.0</span></div></div>
+        </section>
+      </div>
+      <footer class="app-footer"><span>© 2026 NEXUS AI</span><span>Built for curious minds <b>✦</b></span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop" id="noteModal"><div class="modal"><div class="modal-heading"><div><span class="eyebrow">PERSONAL KNOWLEDGE</span><h2>Create a note</h2></div><button class="icon-button" id="closeNote" aria-label="Close">×</button></div><form id="noteForm"><label>Note title<input id="noteTitle" required maxlength="80" placeholder="Give your note a title"></label><label>Your thoughts<textarea id="noteBody" required rows="5" placeholder="Start writing..."></textarea></label><button class="primary-button full-width" type="submit">Save note <span>→</span></button></form></div></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script src="script.js"></script>
+  <script src="dashboard-auth.js"></script>
+  <script src="auth-guard.js"></script>
+</body>
+</html>

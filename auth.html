@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0a12">
+<title>Sign in · NEXUS AI</title>
+<link rel="stylesheet" href="auth.css">
+</head>
+<body>
+<main class="auth-shell">
+  <section class="auth-card">
+    <a class="brand" href="auth.html">
+      <span class="brand-mark"><i></i><i></i><i></i></span>
+      NEXUS<span>AI</span>
+    </a>
+
+    <p class="eyebrow">YOUR PERSONAL KNOWLEDGE SPACE</p>
+    <h1 id="formHeading">Welcome back</h1>
+    <p class="intro" id="formIntro">Sign in to continue to your workspace.</p>
+
+    <form id="authForm">
+      <label id="nameField" class="hidden">
+        Full name
+        <input id="fullName" type="text" autocomplete="name" placeholder="Your full name">
+      </label>
+
+      <label>
+        Email address
+        <input id="email" type="email" required autocomplete="email" placeholder="you@example.com">
+      </label>
+
+      <label>
+        Password
+        <input id="password" type="password" required minlength="6" autocomplete="current-password" placeholder="At least 6 characters">
+      </label>
+
+      <button id="submitBtn" type="submit">Sign in <span>→</span></button>
+    </form>
+
+    <p class="switch-copy">
+      <span id="switchText">New to NEXUS AI?</span>
+      <button id="switchMode" type="button">Create account</button>
+    </p>
+
+    <p class="message" id="authMessage" role="status" aria-live="polite"></p>
+    <p class="security-note">Your account is protected by Supabase authentication.</p>
+  </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>
