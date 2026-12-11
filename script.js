@@ -668,7 +668,7 @@ $(".notification-button").onclick = () =>
 
 if (localStorage.getItem("nexus_theme") === "light") {
   toggleTheme();
-}
+} 
 
 // ===============================
 // END OF NEXUS AI SCRIPT
